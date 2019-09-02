@@ -47,5 +47,5 @@ system.adapter.milight-smart-light.1.connected
 ERROR
 
 ### Device-Options:
-* Invert Colortemperature (Use Kelvin instead of Mired)
+[x] Invert Colortemperature (Use Kelvin instead of Mired)
 
