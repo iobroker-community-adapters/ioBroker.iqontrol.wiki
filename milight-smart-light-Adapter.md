@@ -1,4 +1,6 @@
-# Datapoint-Settings:
+# Milight Bridge v6, RGB+CWWW Mode
+
+## Datapoint-Settings:
 STATE
 milight-smart-light.1.Feuerstelle.fullColor-1.onoff
 
@@ -44,6 +46,6 @@ system.adapter.milight-smart-light.1.connected
 
 ERROR
 
-# Device-Options:
+## Device-Options:
 * Invert Colortemperature (Use Kelvin instead of Mired)
 
