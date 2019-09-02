@@ -1,6 +1,4 @@
-# milight-smart-light Adapter
-
-## Milight Bridge v6, RGB+CWWW Mode
+# Milight Bridge v6, RGB+CWWW Mode
 
 ### Datapoint-Settings:
 STATE
