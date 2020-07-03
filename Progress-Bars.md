@@ -1,8 +1,9 @@
 # Progress Bar:
+![image](https://user-images.githubusercontent.com/49171332/86456912-25913600-bd23-11ea-8376-6da5ac10ce06.png)
 
 To create a progress bar as an icon or tile-background, just use the following code as image-name:
 
-``|data:image/svg+xml;charset=UTF-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="-5 -5 110 110"><rect y="40" width="100" height="20" rx="8" ry="8" fill="grey" stroke-width="0" ></rect><rect y="40" width="{javascript.0.Test.Testblind.LEVEL}" height="20" rx="8" ry="8" fill="red" stroke-width="0" ></rect></svg>``
+``|data:image/svg+xml;charset=UTF-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="-5 -5 110 110"><rect y="40" width="100" height="20" rx="8" ry="8" fill="grey" stroke-width="0" ></rect><rect y="40" width="{javascript.0.Test.LEVEL}" height="20" rx="8" ry="8" fill="red" stroke-width="0" ></rect></svg>``
 
 * javascript.0.Test.LEVEL has to be replaced by your datapoint
 * The colors grey and red may be replaced by the colors you like
