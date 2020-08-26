@@ -2608,6 +2608,10 @@
 
 ![image](https://user-images.githubusercontent.com/49171332/91297933-72334380-e79f-11ea-89e9-9856270af935.png)
 
+![image](https://user-images.githubusercontent.com/49171332/91298910-22557c00-e7a1-11ea-8b36-c2d6a4ea5a47.png)
+![image](https://user-images.githubusercontent.com/49171332/91298985-39946980-e7a1-11ea-819d-5ef982f6d10e.png)
+
+
 ## Blockly:
 ````javascript
 <xml xmlns="https://developers.google.com/blockly/xml">
@@ -4471,8 +4475,6 @@
 To display the count of service-messages in the name use this as device-name: ``Service-meldungen|{javascript.0.Device-Counter.Servicemeldungen.ACTUAL}``
 
 ![image](https://user-images.githubusercontent.com/49171332/91298337-246b0b00-e7a0-11ea-957b-825abc56a477.png)
-![image](https://user-images.githubusercontent.com/49171332/91298910-22557c00-e7a1-11ea-8b36-c2d6a4ea5a47.png)
-![image](https://user-images.githubusercontent.com/49171332/91298985-39946980-e7a1-11ea-819d-5ef982f6d10e.png)
 
 The used values are:
 * STATE: ``javascript.0.Device-Counter.Servicemeldungen.ACTUAL_LIST``
