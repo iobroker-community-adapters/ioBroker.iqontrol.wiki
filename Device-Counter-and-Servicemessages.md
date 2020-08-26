@@ -4490,6 +4490,7 @@ The used values are:
 * HTML: ``javascript.0.Device-Counter.Servicemeldungen.ACTUAL_LIST_HISTORY``
 * ERROR: ``javascript.0.Device-Counter.Servicemeldungen.ACTUAL_LIST_HISTORY``
 
-
+And under options:
+* Capture for button: ``Log leeren`` (german for clear log)
 
 
