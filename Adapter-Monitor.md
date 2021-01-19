@@ -37,7 +37,7 @@
     <variable id="qu^3Pu}?5V`=OdYTLH{I">stateAllByStateHTML</variable>
     <variable id="?B-Th}wpJn#G0+ff9L|Z">stateAllByStateCountedHTML</variable>
   </variables>
-  <block type="procedures_defcustomreturn" id="wSVw=YrfZAID{qtr+f9z" x="-1313" y="-613">
+  <block type="procedures_defcustomreturn" id="wSVw=YrfZAID{qtr+f9z" x="-1737" y="-737">
     <mutation statements="false">
       <arg name="id" varid="-{zM=0_+GJ6MkP+l32kU"></arg>
     </mutation>
@@ -45,7 +45,7 @@
     <field name="SCRIPT">cmV0dXJuICEoICgkKGlkKS5sZW5ndGggPCAxKSB8fCAoIWV4aXN0c1N0YXRlKGlkKSkgKTs=</field>
     <comment pinned="false" h="80" w="160">Beschreibe diese Funktion …</comment>
   </block>
-  <block type="procedures_defcustomreturn" id="a:d_9T;JK^Y5,X_B@FXz" x="-1312" y="-588">
+  <block type="procedures_defcustomreturn" id="a:d_9T;JK^Y5,X_B@FXz" x="-1737" y="-712">
     <mutation statements="false">
       <arg name="selectors" varid="rc_S@-_z*ycDwy=MptjW"></arg>
     </mutation>
@@ -53,106 +53,15 @@
     <field name="SCRIPT">dmFyIHJlc3VsdCA9IFtdOw0KaWYodHlwZW9mIHNlbGVjdG9ycyA9PSAic3RyaW5nIikgc2VsZWN0b3JzID0gW3NlbGVjdG9yc107IC8vQ29udmVydCBzZWxlY3RvcnMgdG8gYW4gYXJyYXkgaWYgaXQgaXMgYSBzdHJpbmcNCnNlbGVjdG9ycy5mb3JFYWNoKGZ1bmN0aW9uKGVudHJ5KXsNCiAgICByZXN1bHQgPSByZXN1bHQuY29uY2F0KEFycmF5LnByb3RvdHlwZS5zbGljZS5hcHBseSgkKGVudHJ5KSkpOw0KfSk7DQpyZXN1bHQgPSByZXN1bHQuZmlsdGVyKGZ1bmN0aW9uKGVsZW1lbnQsIGluZGV4LCBhcnJheSl7IHJldHVybiAoYXJyYXkuaW5kZXhPZihlbGVtZW50KSA9PSBpbmRleCk7IH0pOyAvL1JlbW92ZSBkdXBsaWNhdGVzDQpyZXR1cm4gcmVzdWx0Ow==</field>
     <comment pinned="false" h="80" w="160">selector can be a list of selectors or a string</comment>
   </block>
-  <block type="procedures_defcustomreturn" id="agr2o-v8.6P.ST=anfpW" x="-1312" y="-562">
+  <block type="procedures_defcustomreturn" id="agr2o-v8.6P.ST=anfpW" x="-1737" y="-688">
     <mutation statements="false">
       <arg name="id" varid="-{zM=0_+GJ6MkP+l32kU"></arg>
     </mutation>
-    <field name="NAME">getObject</field>
+    <field name="NAME">_getObject</field>
     <field name="SCRIPT">cmV0dXJuIGdldE9iamVjdChpZCwgJyonKTs=</field>
     <comment pinned="false" h="80" w="160">Beschreibe diese Funktion …</comment>
   </block>
-  <block type="on_ext" id="hQ:Q]2NmwBpz5[kfo%om" x="-763" y="-587">
-    <mutation xmlns="http://www.w3.org/1999/xhtml" items="1"></mutation>
-    <field name="CONDITION">ne</field>
-    <field name="ACK_CONDITION"></field>
-    <value name="OID0">
-      <shadow type="field_oid" id="j4=_-ezKM4_BERrcTABU">
-        <field name="oid">default</field>
-      </shadow>
-      <block type="procedures_callcustomreturn" id="VD7oXF+l;L]gH$=_gqcX" inline="true">
-        <mutation name="selector$">
-          <arg name="selectors"></arg>
-        </mutation>
-        <value name="ARG0">
-          <block type="text" id="GLkk)tn3gWkm#Y,NhEb:">
-            <field name="TEXT">channel[state.id=system.adapter.*.alive]</field>
-          </block>
-        </value>
-      </block>
-    </value>
-    <statement name="STATEMENT">
-      <block type="timeouts_cleartimeout" id="0OOn-02()zGFj#=41_g$">
-        <field name="NAME">timeout</field>
-        <next>
-          <block type="timeouts_cleartimeout" id="7F!pwsxam%6adjLCTKeQ">
-            <field name="NAME">timeout2</field>
-            <next>
-              <block type="timeouts_settimeout" id="x~bzpj{!xXt8);Qud`le">
-                <field name="NAME">timeout</field>
-                <field name="DELAY">5000</field>
-                <field name="UNIT">ms</field>
-                <statement name="STATEMENT">
-                  <block type="procedures_callnoreturn" id="5(-m8ChJ}%}[Ii=J(aox">
-                    <mutation name="checkAdapters"></mutation>
-                  </block>
-                </statement>
-              </block>
-            </next>
-          </block>
-        </next>
-      </block>
-    </statement>
-    <next>
-      <block type="on_ext" id="dy2Pz`8gJ5w4j{)$!x$+">
-        <mutation xmlns="http://www.w3.org/1999/xhtml" items="1"></mutation>
-        <field name="CONDITION">ne</field>
-        <field name="ACK_CONDITION"></field>
-        <value name="OID0">
-          <shadow type="field_oid">
-            <field name="oid">default</field>
-          </shadow>
-          <block type="procedures_callcustomreturn" id="1jLVDpt-YXS)~%/Nujz3" inline="true">
-            <mutation name="selector$">
-              <arg name="selectors"></arg>
-            </mutation>
-            <value name="ARG0">
-              <block type="text" id="#sh)`a+640@WO=JvO^mm">
-                <field name="TEXT">channel[state.id=*.info.connection]</field>
-              </block>
-            </value>
-          </block>
-        </value>
-        <statement name="STATEMENT">
-          <block type="timeouts_cleartimeout" id=";t~e9@]p2Spz+YM?.?o:">
-            <field name="NAME">timeout</field>
-            <next>
-              <block type="timeouts_cleartimeout" id="Yt[Q.l:F*K-,9)72@}2(">
-                <field name="NAME">timeout2</field>
-                <next>
-                  <block type="timeouts_settimeout" id="gQj(ZU|?A~WT$;^R!.Ty">
-                    <field name="NAME">timeout2</field>
-                    <field name="DELAY">5000</field>
-                    <field name="UNIT">ms</field>
-                    <statement name="STATEMENT">
-                      <block type="procedures_callnoreturn" id="2u(vVOD-JE+99P,jjU|/">
-                        <mutation name="checkAdapters"></mutation>
-                      </block>
-                    </statement>
-                  </block>
-                </next>
-              </block>
-            </next>
-          </block>
-        </statement>
-        <next>
-          <block type="procedures_callnoreturn" id="=Ql1x=,knrBeWailBN1u">
-            <mutation name="checkAdapters"></mutation>
-          </block>
-        </next>
-      </block>
-    </next>
-  </block>
-  <block type="create" id="9T^;okU}hhWJ7+h8l$9}" x="-1737" y="-438">
+  <block type="create" id="9T^;okU}hhWJ7+h8l$9}" x="-1737" y="-587">
     <field name="NAME">Device-Counter.Adapter-Monitor.countAll</field>
     <value name="VALUE">
       <block type="math_number" id="TKG3SoNl6QYh%m(x(Xr[">
@@ -435,6 +344,97 @@
       </block>
     </next>
   </block>
+  <block type="on_ext" id="hQ:Q]2NmwBpz5[kfo%om" x="-763" y="-587">
+    <mutation xmlns="http://www.w3.org/1999/xhtml" items="1"></mutation>
+    <field name="CONDITION">ne</field>
+    <field name="ACK_CONDITION"></field>
+    <value name="OID0">
+      <shadow type="field_oid" id="j4=_-ezKM4_BERrcTABU">
+        <field name="oid">default</field>
+      </shadow>
+      <block type="procedures_callcustomreturn" id="VD7oXF+l;L]gH$=_gqcX" inline="true">
+        <mutation name="selector$">
+          <arg name="selectors"></arg>
+        </mutation>
+        <value name="ARG0">
+          <block type="text" id="GLkk)tn3gWkm#Y,NhEb:">
+            <field name="TEXT">channel[state.id=system.adapter.*.alive]</field>
+          </block>
+        </value>
+      </block>
+    </value>
+    <statement name="STATEMENT">
+      <block type="timeouts_cleartimeout" id="0OOn-02()zGFj#=41_g$">
+        <field name="NAME">timeout</field>
+        <next>
+          <block type="timeouts_cleartimeout" id="7F!pwsxam%6adjLCTKeQ">
+            <field name="NAME">timeout2</field>
+            <next>
+              <block type="timeouts_settimeout" id="x~bzpj{!xXt8);Qud`le">
+                <field name="NAME">timeout</field>
+                <field name="DELAY">5000</field>
+                <field name="UNIT">ms</field>
+                <statement name="STATEMENT">
+                  <block type="procedures_callnoreturn" id="5(-m8ChJ}%}[Ii=J(aox">
+                    <mutation name="checkAdapters"></mutation>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+    <next>
+      <block type="on_ext" id="dy2Pz`8gJ5w4j{)$!x$+">
+        <mutation xmlns="http://www.w3.org/1999/xhtml" items="1"></mutation>
+        <field name="CONDITION">ne</field>
+        <field name="ACK_CONDITION"></field>
+        <value name="OID0">
+          <shadow type="field_oid">
+            <field name="oid">default</field>
+          </shadow>
+          <block type="procedures_callcustomreturn" id="1jLVDpt-YXS)~%/Nujz3" inline="true">
+            <mutation name="selector$">
+              <arg name="selectors"></arg>
+            </mutation>
+            <value name="ARG0">
+              <block type="text" id="#sh)`a+640@WO=JvO^mm">
+                <field name="TEXT">channel[state.id=*.info.connection]</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <statement name="STATEMENT">
+          <block type="timeouts_cleartimeout" id=";t~e9@]p2Spz+YM?.?o:">
+            <field name="NAME">timeout</field>
+            <next>
+              <block type="timeouts_cleartimeout" id="Yt[Q.l:F*K-,9)72@}2(">
+                <field name="NAME">timeout2</field>
+                <next>
+                  <block type="timeouts_settimeout" id="gQj(ZU|?A~WT$;^R!.Ty">
+                    <field name="NAME">timeout2</field>
+                    <field name="DELAY">5000</field>
+                    <field name="UNIT">ms</field>
+                    <statement name="STATEMENT">
+                      <block type="procedures_callnoreturn" id="2u(vVOD-JE+99P,jjU|/">
+                        <mutation name="checkAdapters"></mutation>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </statement>
+        <next>
+          <block type="procedures_callnoreturn" id="=Ql1x=,knrBeWailBN1u">
+            <mutation name="checkAdapters"></mutation>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
   <block type="procedures_defnoreturn" id="X;c_HjW/RjzD$ePI_r3s" x="-762" y="-87">
     <field name="NAME">checkAdapters</field>
     <comment pinned="false" h="80" w="160">Beschreibe diese Funktion …</comment>
@@ -673,7 +673,7 @@
                                                                                                 </value>
                                                                                                 <value name="OBJECT">
                                                                                                   <block type="procedures_callcustomreturn" id="]Y4qKVTVI+.DEz#CJYk5" inline="true">
-                                                                                                    <mutation name="getObject">
+                                                                                                    <mutation name="_getObject">
                                                                                                       <arg name="id"></arg>
                                                                                                     </mutation>
                                                                                                     <value name="ARG0">
@@ -701,7 +701,7 @@
                                                                                             </value>
                                                                                             <value name="OBJECT">
                                                                                               <block type="procedures_callcustomreturn" id=".}cJ_)V0)%vV9F*U/7}B" inline="true">
-                                                                                                <mutation name="getObject">
+                                                                                                <mutation name="_getObject">
                                                                                                   <arg name="id"></arg>
                                                                                                 </mutation>
                                                                                                 <value name="ARG0">
@@ -797,7 +797,7 @@
                                                                                                                 </value>
                                                                                                                 <value name="OBJECT">
                                                                                                                   <block type="procedures_callcustomreturn" id="^Qr_YWjHC=D,z^2wypa`" inline="true">
-                                                                                                                    <mutation name="getObject">
+                                                                                                                    <mutation name="_getObject">
                                                                                                                       <arg name="id"></arg>
                                                                                                                     </mutation>
                                                                                                                     <value name="ARG0">
@@ -857,7 +857,7 @@
                                                                                                                         </value>
                                                                                                                         <value name="OBJECT">
                                                                                                                           <block type="procedures_callcustomreturn" id="{$e(y6K.*JQ$ah@/}]le" inline="true">
-                                                                                                                            <mutation name="getObject">
+                                                                                                                            <mutation name="_getObject">
                                                                                                                               <arg name="id"></arg>
                                                                                                                             </mutation>
                                                                                                                             <value name="ARG0">
@@ -894,7 +894,7 @@
                                                                                                                             </value>
                                                                                                                             <value name="OBJECT">
                                                                                                                               <block type="procedures_callcustomreturn" id="[gAT)5pbZozT6#w9m`d7" inline="true">
-                                                                                                                                <mutation name="getObject">
+                                                                                                                                <mutation name="_getObject">
                                                                                                                                   <arg name="id"></arg>
                                                                                                                                 </mutation>
                                                                                                                                 <value name="ARG0">
@@ -1074,7 +1074,7 @@
                                                                                                                     </value>
                                                                                                                     <value name="OBJECT">
                                                                                                                       <block type="procedures_callcustomreturn" id="gy%EqoTwak`mce.|moRZ" inline="true">
-                                                                                                                        <mutation name="getObject">
+                                                                                                                        <mutation name="_getObject">
                                                                                                                           <arg name="id"></arg>
                                                                                                                         </mutation>
                                                                                                                         <value name="ARG0">
@@ -1134,7 +1134,7 @@
                                                                                                                             </value>
                                                                                                                             <value name="OBJECT">
                                                                                                                               <block type="procedures_callcustomreturn" id="kZ:LLnmRnq**i3O,3ZGG" inline="true">
-                                                                                                                                <mutation name="getObject">
+                                                                                                                                <mutation name="_getObject">
                                                                                                                                   <arg name="id"></arg>
                                                                                                                                 </mutation>
                                                                                                                                 <value name="ARG0">
@@ -1171,7 +1171,7 @@
                                                                                                                                 </value>
                                                                                                                                 <value name="OBJECT">
                                                                                                                                   <block type="procedures_callcustomreturn" id="[_+}.t}=r=xG%R0K]s:u" inline="true">
-                                                                                                                                    <mutation name="getObject">
+                                                                                                                                    <mutation name="_getObject">
                                                                                                                                       <arg name="id"></arg>
                                                                                                                                     </mutation>
                                                                                                                                     <value name="ARG0">
@@ -1256,7 +1256,7 @@
                                                                                                                     </value>
                                                                                                                     <value name="OBJECT">
                                                                                                                       <block type="procedures_callcustomreturn" id="}0OO`Tj|j7W[kChrf{7h" inline="true">
-                                                                                                                        <mutation name="getObject">
+                                                                                                                        <mutation name="_getObject">
                                                                                                                           <arg name="id"></arg>
                                                                                                                         </mutation>
                                                                                                                         <value name="ARG0">
@@ -1316,7 +1316,7 @@
                                                                                                                             </value>
                                                                                                                             <value name="OBJECT">
                                                                                                                               <block type="procedures_callcustomreturn" id="bx_`+AsR]m$%.%p2onP6" inline="true">
-                                                                                                                                <mutation name="getObject">
+                                                                                                                                <mutation name="_getObject">
                                                                                                                                   <arg name="id"></arg>
                                                                                                                                 </mutation>
                                                                                                                                 <value name="ARG0">
@@ -1403,7 +1403,7 @@
                                                                                                             </value>
                                                                                                             <value name="OBJECT">
                                                                                                               <block type="procedures_callcustomreturn" id="!vQ{`[~=zG@_DWOrcC3b" inline="true">
-                                                                                                                <mutation name="getObject">
+                                                                                                                <mutation name="_getObject">
                                                                                                                   <arg name="id"></arg>
                                                                                                                 </mutation>
                                                                                                                 <value name="ARG0">
@@ -1463,7 +1463,7 @@
                                                                                                                     </value>
                                                                                                                     <value name="OBJECT">
                                                                                                                       <block type="procedures_callcustomreturn" id=".nx1GSj20mK`%2^:0c(X" inline="true">
-                                                                                                                        <mutation name="getObject">
+                                                                                                                        <mutation name="_getObject">
                                                                                                                           <arg name="id"></arg>
                                                                                                                         </mutation>
                                                                                                                         <value name="ARG0">
@@ -1535,7 +1535,7 @@
                                                                                                     </value>
                                                                                                     <value name="OBJECT">
                                                                                                       <block type="procedures_callcustomreturn" id="?!v)Q*JM,PZesyp){aw|" inline="true">
-                                                                                                        <mutation name="getObject">
+                                                                                                        <mutation name="_getObject">
                                                                                                           <arg name="id"></arg>
                                                                                                         </mutation>
                                                                                                         <value name="ARG0">
