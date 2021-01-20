@@ -6,6 +6,9 @@
 * The clear text is written in german, maybe you need to adjust that
 * The script will create some datapoints under javascript.0.Device-Counter.Adapter-Monitor (maybe you have to restart, once you started it the first time)
 
+<details>
+<summary>Blockly-Export:</summary>
+
 ```javascript
 <xml xmlns="https://developers.google.com/blockly/xml">
   <variables>
@@ -2594,7 +2597,7 @@
   </block>
 </xml>
 ```
-
+<details>
 
 
 ## iQontrol-Konfig:
