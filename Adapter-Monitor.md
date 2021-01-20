@@ -7,7 +7,7 @@
 * The script will create some datapoints under javascript.0.Device-Counter.Adapter-Monitor (maybe you have to restart, once you started it the first time)
 
 <details>
-<summary>Blockly-Export: (_klick to open_)</summary>
+<summary>Blockly-Export: (<ins>klick to open</ins>)</summary>
 
 ```javascript
 <xml xmlns="https://developers.google.com/blockly/xml">
