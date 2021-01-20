@@ -2597,7 +2597,7 @@
   </block>
 </xml>
 ```
-<details>
+</details>
 
 
 ## iQontrol-Konfig:
