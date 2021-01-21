@@ -2629,3 +2629,10 @@
 </details>
 
 
+## iQontrol-Konfig:
+
+* Create a new device with device-type ``value``
+* Config it like this:
+![image](https://user-images.githubusercontent.com/49171332/91284263-f4b20800-e78b-11ea-8563-94ad8853d957.png)
+![image](https://user-images.githubusercontent.com/49171332/91284372-1a3f1180-e78c-11ea-87bb-6a43509c907c.png)
+![image](https://user-images.githubusercontent.com/49171332/91284441-3347c280-e78c-11ea-91fb-7cee4ddb8857.png)
