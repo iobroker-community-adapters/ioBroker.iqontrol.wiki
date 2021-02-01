@@ -423,7 +423,7 @@ The blockly script uses the colors for the html description as defined in the tr
 
 # Icons
 
-Upload the attached icons in iQontrol under ```Images/Widgets``` in ```/usericons```. Please make sure to name the icons according to the values from "typesText" from the trashschedule adapter. When using Umlauts, this might be a little tricky, but should work.
+Upload the attached icons in iQontrol under ```Images/Widgets``` in ```/usericons```. **Please make sure to name the icons according to the values from "typesText" from the trashschedule adapter**. When using Umlauts, this might be a little tricky, but should work.
 
 ![restmüll](https://user-images.githubusercontent.com/4923159/104095433-0d344200-5297-11eb-9627-6b8235e1c863.png)
 ![papiertonne](https://user-images.githubusercontent.com/4923159/104095434-0e656f00-5297-11eb-8cea-19fd5407b3c1.png)
