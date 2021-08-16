@@ -1,4 +1,5 @@
 ### Übernehmen der Dark-Mode-Einstellungen in Widgets
+(Betrifft Widget-Entwickler)
 Dazu gibt es den neuen Befehl "getOptions", welcher die Nutzer-Einstellungen von iQontrol als Objekt im Widget per postMessage empfängt. So kann man es im Widget implementieren:
 ````javascript
 //Ask for options
