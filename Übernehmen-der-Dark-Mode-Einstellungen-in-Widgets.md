@@ -31,7 +31,10 @@ function receivePostMessage(event) { //event = {data: message data, origin: url 
 ````
 
 In diesen Options gibt es die Option LayoutColorModeDarkEnable. Dies kann die Werte 'disabled', 'always' oder null (= default = reagiere auf die Dark-Mode-Vorgaben des Betriebssystems) haben.
-Nachdem man somit nun die Einstellungen des Nutzers bekommen hat, kann man eine Funktion bauen, die entsprechend der Optionen die Dark-Mode-Einstellungen vornimmt. Bsp.:
+
+Nachdem man somit nun die Einstellungen des Nutzers bekommen hat, kann man eine Funktion bauen, die entsprechend der Optionen die Dark-Mode-Einstellungen vornimmt. 
+
+Bsp.:
 
 ````javascript
 //Handle Options
