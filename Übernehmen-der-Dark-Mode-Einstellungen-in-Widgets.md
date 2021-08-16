@@ -68,9 +68,10 @@ function handleOptions(){
 ````
 
 Wenn das ganze 'disabled' ist, passiert gar nichts. Bei 'always' wird applyColorMode('dark') aufgerufen. Und bei default wird ein Event-Listener aktiviert, der auf die Änderungen des Betriebssystems im Dark-Mode reagiert und entsprechend applyColorMode aufruft.
-applyColorMode selbst schreibt oder entfernt jetzt eine Klasse 'color-mode-dark' in den <html>-Tag, je nachdem, ob der Dark-Mode greifen soll, oder nicht.
 
-Als drittes braucht man jetzt noch CSS-Styles, die auf die Klasse html.color-mode-dark reagieren:
+Die Funktion applyColorMode selbst schreibt oder entfernt jetzt eine Klasse ``color-mode-dark`` in den ``<html>``-Tag, je nachdem, ob der Dark-Mode greifen soll, oder nicht.
+
+Als drittes braucht man jetzt noch CSS-Styles, die auf die Klasse ``html.color-mode-dark`` reagieren:
 ````css
 html.color-mode-dark .myExampleArea {
 	background: #757575;
