@@ -104,7 +104,7 @@ Wenn es solche alias gibt, die einer Aufzählung zugeordnet sind, dann geht es i
 
 **Unter Allgemein rechts die sortiert Liste auswählen**
 
-![](https://forum.iobroker.net/assets/uploads/files/1641916634244-bildschirmfoto-2022-01-11-um-16.56.46.png)
+![](https://forum.iobroker.net/assets/uploads/files/1641916722860-bildschirmfoto-2022-01-11-um-16.58.26.png)
 
 **Styling und Icon-Replacement mache ich zum Schluss, wenn die Liste steht.**
 
