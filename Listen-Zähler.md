@@ -7,6 +7,43 @@ Dieses Beispiel ist aber nur eine Möglichkeit von vielen Möglichkeiten den Sel
 
 ![](https://forum.iobroker.net/assets/uploads/files/1641915591543-bildschirmfoto-2022-01-11-um-16.39.20-resized.png) 
 
+Hier der RAW eines solchen alias als Beispiel
+
+`{
+  "type": "state",
+  "common": {
+    "name": "Bad Fenster links",
+    "def": 0,
+    "type": "number",
+    "read": true,
+    "write": false,
+    "min": 0,
+    "max": 2,
+    "states": {
+      "0": "geschlossen",
+      "1": "gekippt",
+      "2": "geöffnet"
+    },
+    "role": "window.value",
+    "alias": {
+      "id": "hm-rpc.0.xxx.1.STATE"
+    },
+    "desc": "per Script erstellt",
+    "unit": ""
+  },
+  "native": {},
+  "from": "system.adapter.javascript.0",
+  "user": "system.user.admin",
+  "ts": 1615639416752,
+  "_id": "alias.0.Fenster.Bad_Fenster_links",
+  "acl": {
+    "object": 1636,
+    "state": 1636,
+    "owner": "system.user.admin",
+    "ownerGroup": "system.group.administrator"
+  }
+}`
+
 Diese alias habe ich dann einer Aufzählung zugeordnet.
 
 ![](https://forum.iobroker.net/assets/uploads/files/1641915583813-bildschirmfoto-2022-01-11-um-16.39.00.png)
