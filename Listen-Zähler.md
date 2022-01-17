@@ -215,7 +215,7 @@ Hier noch die Blocklys zum Download (entpacken, die Textdatei öffnen, den gesam
 
 [Türen_Überschrift_Blockly](https://forum.iobroker.net/assets/uploads/files/1642321283178-iqontrol_tueren_ueberschrift.zip)
 
-[Batterie_LOWBAT_Überschrift_Blockly](https://forum.iobroker.net/assets/uploads/files/1642437336080-iqontrol_batterien_lowbat_ueberschrift.zip)
+[Batterien_LOWBAT_Überschrift_Blockly](https://forum.iobroker.net/assets/uploads/files/1642437336080-iqontrol_batterien_lowbat_ueberschrift.zip)
 
 [Batterien_Volt_Überschrift_Blockly](https://forum.iobroker.net/assets/uploads/files/1642438538178-iqontrol_batterien_volt_ueberschrift.zip)
 
