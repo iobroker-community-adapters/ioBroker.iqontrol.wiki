@@ -1,6 +1,6 @@
 Beschreibung von @dslraser aus dem [ioBroker Forum](https://forum.iobroker.net/post/739164)
 
-# **Beispiel Fensterliste**
+#**Beispiel Fensterliste**
 
 Ich verwende alias'e in einem Ordner, also bei mir sind die alias'e in einem "Channel" / Ordner.
 Dieses Beispiel ist aber nur eine Möglichkeit von vielen Möglichkeiten den Selektor zu verwenden.
@@ -160,7 +160,7 @@ Widget erstellen/speichern und erstmal in der iQontrol View schauen was in der L
 
 ![](https://forum.iobroker.net/assets/uploads/files/1641918641156-bildschirmfoto-2022-01-11-um-17.28.49.png)
 
-# Überschriften in Listen dynamisch
+##Überschriften in Listen dynamisch
 
 **Wer andere Überschriften möchte**
 
