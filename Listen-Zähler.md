@@ -1,0 +1,128 @@
+Beschreibung von @dslraser aus dem [ioBroker Forum](https://forum.iobroker.net/post/739164)
+
+# **Beispiel Fensterliste**
+
+Ich verwende alias'e in einem Ordner, also bei mir sind die alias'e in einem "Channel" / Ordner.
+Dieses Beispiel ist aber nur eine Möglichkeit von vielen Möglichkeiten den Selektor zu verwenden.
+
+![](https://forum.iobroker.net/assets/uploads/files/1641915591543-bildschirmfoto-2022-01-11-um-16.39.20-resized.png) 
+
+Diese alias habe ich dann einer Aufzählung zugeordnet.
+
+![](https://forum.iobroker.net/assets/uploads/files/1641915583813-bildschirmfoto-2022-01-11-um-16.39.00.png)
+
+Wenn es solche alias gibt, die einer Aufzählung zugeordnet sind, dann geht es im iQontrol Backend weiter.
+
+**über das Plus (+) eine neue Liste anlegen (Beispiel Fensterliste)**
+
+![](https://forum.iobroker.net/assets/uploads/files/1641915689506-bildschirmfoto-2022-01-11-um-16.40.40.png)
+
+**dann rechts auf den Bleistift klicken**
+
+![](https://forum.iobroker.net/assets/uploads/files/1641915785613-bildschirmfoto-2022-01-11-um-16.42.44.png)
+
+**3 Counter anlegen**
+
+![](https://forum.iobroker.net/assets/uploads/files/1641915837395-bildschirmfoto-2022-01-11-um-16.43.21.png)
+
+**jeweils rechts auf den Bleistift klicken, Beispiel gekippt**
+
+![](https://forum.iobroker.net/assets/uploads/files/1641915923799-bildschirmfoto-2022-01-11-um-16.45.06.png)
+
+**Beispiel geöffnet**
+
+![](https://forum.iobroker.net/assets/uploads/files/1641915968225-bildschirmfoto-2022-01-11-um-16.45.57.png)
+
+**Beispiel geschlossen**
+
+![](https://forum.iobroker.net/assets/uploads/files/1641916006973-bildschirmfoto-2022-01-11-um-16.46.33.png)
+
+**zwei Calculations anlegen**
+
+![](https://forum.iobroker.net/assets/uploads/files/1641916065761-bildschirmfoto-2022-01-11-um-16.47.16.png)
+
+**Fenster_sortiert auf dem Bleistift rechts anklicken.Diese Ansicht ist auch die Reihenfolge, wie die spätere sortierte Liste angezeigt wird. Also zuerst gekippt, dann geöffnet und dann geschlossen. Wer eine andere Reihenfolge will, der kann auch rechts bei den Strichen per Drag & Drop verschieben.**
+
+![](https://forum.iobroker.net/assets/uploads/files/1641916141291-bildschirmfoto-2022-01-11-um-16.48.48-resized.png)
+
+**Fenster_geoeffnet_oder_gekippt auf dem Bleistift rechts anklicken.**
+
+![](https://forum.iobroker.net/assets/uploads/files/1641916225742-bildschirmfoto-2022-01-11-um-16.50.11.png)
+
+**Es kann sein, das man an einigen Stellen zuvor zwischenspeichern muss, damit die Listen auch angelegt werden und somit vorhanden sind.**
+
+**Jetzt folgt Teil 2 - Das Widget anlegen**
+
+**Unter Geräte WIDGET AUTOMATISCH ERSTELLEN anklicken**
+
+![](https://forum.iobroker.net/assets/uploads/files/1641916462767-bildschirmfoto-2022-01-11-um-16.53.18.png)
+
+**Namen vergeben und Quelle Device-Counter auswählen** 
+
+![](https://forum.iobroker.net/assets/uploads/files/1641916545579-bildschirmfoto-2022-01-11-um-16.55.06.png)
+
+**Es öffnet sich**
+
+![](https://forum.iobroker.net/assets/uploads/files/1641916634244-bildschirmfoto-2022-01-11-um-16.56.46.png)
+
+**Unter Allgemein rechts die sortiert Liste auswählen**
+
+![](https://forum.iobroker.net/assets/uploads/files/1641916634244-bildschirmfoto-2022-01-11-um-16.56.46.png)
+
+**Styling und Icon-Replacement mache ich zum Schluss, wenn die Liste steht.**
+
+**Unter Datapoint Detection für diese Art alias ändern auf name**
+
+`name;plainText` 
+
+damit werden die Namen der Datenpunkte angezeigt.
+
+Widget erstellen/speichern und erstmal in der iQontrol View schauen was in der Liste steht.
+
+**Wenn nun das Widget wieder bearbeitet werden soll, dann über den Bleistift rechts öffnen.**
+
+![](https://forum.iobroker.net/assets/uploads/files/1641917154140-bildschirmfoto-2022-01-11-um-17.05.32-resized.png)
+
+**Dann bei diesem Datenpunkt rechts auf den Bleistift klicken.**
+
+![](https://forum.iobroker.net/assets/uploads/files/1641917233812-bildschirmfoto-2022-01-11-um-17.06.29.png)
+
+**Dann ist man wieder hier**
+
+![](https://forum.iobroker.net/assets/uploads/files/1641917287503-bildschirmfoto-2022-01-11-um-17.07.57.png)
+
+**Beispiel Styling**
+
+![](https://forum.iobroker.net/assets/uploads/files/1641918205340-bildschirmfoto-2022-01-11-um-17.22.47.png)
+
+![](https://forum.iobroker.net/assets/uploads/files/1641918261971-bildschirmfoto-2022-01-11-um-17.23.40.png)
+
+![](https://forum.iobroker.net/assets/uploads/files/1641918271268-bildschirmfoto-2022-01-11-um-17.23.52.png)
+
+![](https://forum.iobroker.net/assets/uploads/files/1641918282872-bildschirmfoto-2022-01-11-um-17.24.01.png)
+
+![](https://forum.iobroker.net/assets/uploads/files/1641918292673-bildschirmfoto-2022-01-11-um-17.24.11.png)
+
+**Beispiel Icon-Replacement**
+
+![](https://forum.iobroker.net/assets/uploads/files/1641918398270-bildschirmfoto-2022-01-11-um-17.25.52.png)
+
+![](https://forum.iobroker.net/assets/uploads/files/1641918406846-bildschirmfoto-2022-01-11-um-17.26.03.png)
+
+![](https://forum.iobroker.net/assets/uploads/files/1641918416230-bildschirmfoto-2022-01-11-um-17.26.14.png)
+
+**Badge einfügen (die Anzahl der geöffneten/gekippten Fenster)**
+
+![](https://forum.iobroker.net/assets/uploads/files/1641918540532-bildschirmfoto-2022-01-11-um-17.28.11.png)
+
+**Rechts auf den Bleistift und den Datenpunkt mit value (Zahl) auswählen**
+
+![](https://forum.iobroker.net/assets/uploads/files/1641918590709-bildschirmfoto-2022-01-11-um-17.28.24.png)
+
+**Bis auf die Überschrift (erkläre ich später) sieht es dann bei mir so aus.**
+
+![](https://forum.iobroker.net/assets/uploads/files/1641918641156-bildschirmfoto-2022-01-11-um-17.28.49.png)
+
+**Wer andere Überschriften möchte**
+
+Erklärung folgt...
