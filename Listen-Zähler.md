@@ -160,7 +160,7 @@ Widget erstellen/speichern und erstmal in der iQontrol View schauen was in der L
 
 ![](https://forum.iobroker.net/assets/uploads/files/1641918641156-bildschirmfoto-2022-01-11-um-17.28.49.png)
 
-## Überschriften dynamisch
+# Überschriften dynamisch
 
 **Wer andere Überschriften möchte**
 
