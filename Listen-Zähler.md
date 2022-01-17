@@ -160,6 +160,68 @@ Widget erstellen/speichern und erstmal in der iQontrol View schauen was in der L
 
 ![](https://forum.iobroker.net/assets/uploads/files/1641918641156-bildschirmfoto-2022-01-11-um-17.28.49.png)
 
+## Überschriften in Listen dynamisch
+
 **Wer andere Überschriften möchte**
 
-Erklärung folgt...
+Ich verwende kleine Blockly um die Überschriften der Listen dynamisch mit Icon und Smileys zu versehen. Diese Icon oder Smileys verändern sich je nach Zustand der Geräte in den Listen.
+Diese Blockly erstellen in 0_userdata.0 jeweils zwei Datenpunkte. Einen für die HTML-Überschrift und einen um die Icon/Smileys an/aus schalten zu können.
+
+![](https://forum.iobroker.net/assets/uploads/files/1642246168564-bildschirmfoto-2022-01-15-um-12.28.08.png)
+
+Die Überschrift habe ich hier in den Widget Einstellungen verlinkt.
+
+![](https://forum.iobroker.net/assets/uploads/files/1642246224906-bildschirmfoto-2022-01-15-um-12.26.15.png)
+
+Beispiel:
+
+`Temperaturen| {0_userdata.0.iQontrol.Listen.Temperaturen.Temperaturen_Ueberschrift}`
+
+Für die Icon im Blockly habe ich mir jeweils welche aus iQontrol ausgesucht. Um den Link zu finden und Dein gewünschtes Icon auszuwählen kannst Du es Dir so suchen (rechte Maustaste, Bildadresse kopieren) und in das Blockly einfügen.
+
+![](https://forum.iobroker.net/assets/uploads/files/1642246408878-bildschirmfoto-2022-01-15-um-12.24.14.png)
+
+hier:
+
+![](https://forum.iobroker.net/assets/uploads/files/1642246485774-bildschirmfoto-2022-01-15-um-12.34.22.png)
+
+Die Zahlen im Blockly stehen für die Größe des Icon.
+
+Beim ersten Start verursachen die Blockly eine Fehlermeldung, da die Datenpunkte erst angelegt werden und das Blockly schon drauf zugreifen will, aber die DP noch nicht finden kann.
+Diese Blockly nach dem einrichten also starten/stoppen und wieder starten. Beim zweiten Start sollte keine Fehlermeldung mehr kommen.
+
+Meine aktuelle Ansicht am Handy sieht so aus:
+
+![](https://forum.iobroker.net/assets/uploads/files/1642438632054-img_0586.jpg)
+
+Ich verwende in diesem Beispiel Kacheln im Format 3x0,5. Beim Klick auf das vergrößern Symbol, rechts oben an der Kachel, öffnet sich die Vollbildansicht mit der gesamten Liste.
+Geräte wie Licht/Steckdosen usw. sind direkt in den Listen schaltbar. (klick auf das Symbol oder die Schrift bzw. den Zustand rechts in der Liste schaltet das Gerät an/aus)
+
+Hier noch die Blocklys zum Download (entpacken, die Textdatei öffnen, den gesamten Inhalt der Textdatei in die Zwischenablage kopieren und im Javasscriptadapter in ein neues leeres Blockly importieren)
+
+[Temperaturen_Überschrift_Blockly](https://forum.iobroker.net/assets/uploads/files/1642246911140-iqontrol_temperaturen_ueberschrift.zip)
+
+[Luftfeuchtigkeit_Überschrift_Blockly](https://forum.iobroker.net/assets/uploads/files/1642247046141-iqontrol_luftfeuchtigkeit_ueberschrift.zip)
+
+[Rollos_Überschrift_Blockly](https://forum.iobroker.net/assets/uploads/files/1642247160686-iqontrol_rollos_ueberschrift.zip)
+
+[Lichter_Überschrift_Blockly](https://forum.iobroker.net/assets/uploads/files/1642247249656-iqontrol_lichter_ueberschrift.zip)
+
+[Steckdosen_Überschrift_Blockly](https://forum.iobroker.net/assets/uploads/files/1642247326896-iqontrol_steckdosen_ueberschrift.zip)
+
+[Bewegungsmelder_Überschrift_Blockly](https://forum.iobroker.net/assets/uploads/files/1642247402002-iqontrol_bewegungsmelder_ueberschrift.zip)
+
+[Fenster_Überschrift_Blockly](https://forum.iobroker.net/assets/uploads/files/1642321268128-iqontrol_fenster_ueberschrift.zip)
+
+[Türen_Überschrift_Blockly](https://forum.iobroker.net/assets/uploads/files/1642321283178-iqontrol_tueren_ueberschrift.zip)
+
+[Batterie_LOWBAT_Überschrift_Blockly](https://forum.iobroker.net/assets/uploads/files/1642437336080-iqontrol_batterien_lowbat_ueberschrift.zip)
+
+[Batterien_Volt_Überschrift_Blockly](https://forum.iobroker.net/assets/uploads/files/1642438538178-iqontrol_batterien_volt_ueberschrift.zip)
+
+Hier noch die Sicherung von meinem View und von den Listen. (zum Import in iQontrol)
+
+[View](https://forum.iobroker.net/assets/uploads/files/1642438728731-2022-01-17_iqontrol_0_selected_views.json.zip)
+
+[Listen](https://forum.iobroker.net/assets/uploads/files/1642438742723-2022-01-17_iqontrol_0_lists.json.zip)
+
