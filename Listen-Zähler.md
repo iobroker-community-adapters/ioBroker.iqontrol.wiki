@@ -300,3 +300,20 @@ Beschreibung von @dslraser aus dem [ioBroker Forum](https://forum.iobroker.net/p
 [2022-01-17_iqontrol_0_selected_views.json.zip](https://github.com/dslraser/iQontrol_Wiki/files/7891282/2022-01-17_iqontrol_0_selected_views.json.zip)
 </details>
 
+# -Lichterliste
+
+<details>
+<summary>Lichterliste Beispiel Bilder Anleitung: (<ins>klick to open</ins>)</summary>
+
+<img width="1332" alt="Bildschirmfoto 2022-01-18 um 19 07 35" src="https://user-images.githubusercontent.com/32881445/149995090-8406ba28-cb23-4a47-aed2-352fb4ecec6c.png">
+<img width="1220" alt="Bildschirmfoto 2022-01-18 um 19 07 50" src="https://user-images.githubusercontent.com/32881445/149995096-c94c8fad-fdbe-4e4f-b05d-0c5cf7adb089.png">
+<img width="1206" alt="Bildschirmfoto 2022-01-18 um 19 08 04" src="https://user-images.githubusercontent.com/32881445/149995098-dceb8365-a5c7-4f43-8379-653924e0a918.png">
+<img width="1196" alt="Bildschirmfoto 2022-01-18 um 19 08 18" src="https://user-images.githubusercontent.com/32881445/149995099-10becfc6-0d40-41c8-bf3f-ab52c0cbaea5.png">
+<img width="1265" alt="Bildschirmfoto 2022-01-18 um 19 08 38" src="https://user-images.githubusercontent.com/32881445/149995102-5e438ee1-fa7f-453c-8899-fbc35b6325b4.png">
+<img width="1269" alt="Bildschirmfoto 2022-01-18 um 19 08 52" src="https://user-images.githubusercontent.com/32881445/149995104-34e5f900-5e68-45bd-9cd2-6f799b959dc7.png">
+<img width="1309" alt="Bildschirmfoto 2022-01-18 um 19 09 31" src="https://user-images.githubusercontent.com/32881445/149995107-96c5cd33-9f18-4504-962d-d3f4943d4ed8.png">
+<img width="1307" alt="Bildschirmfoto 2022-01-18 um 19 09 58" src="https://user-images.githubusercontent.com/32881445/149995110-826b4699-fafa-45c8-9823-4fbf6b85a8aa.png">
+<img width="1279" alt="Bildschirmfoto 2022-01-18 um 19 10 30" src="https://user-images.githubusercontent.com/32881445/149995111-30a6a2b3-9556-47b7-96dd-2c32ad99f1e1.png">
+<img width="546" alt="Bildschirmfoto 2022-01-18 um 19 10 59" src="https://user-images.githubusercontent.com/32881445/149995112-2a7d3225-9c64-48e6-8372-0b83f5c6e292.png">
+<img width="1653" alt="Bildschirmfoto 2022-01-18 um 19 11 23" src="https://user-images.githubusercontent.com/32881445/149995113-452861c4-0156-4896-826d-06d7047fb6c7.png">
+</details>
