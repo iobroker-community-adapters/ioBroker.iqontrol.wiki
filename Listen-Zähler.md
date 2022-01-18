@@ -5,7 +5,8 @@ Beschreibung von @dslraser aus dem [ioBroker Forum](https://forum.iobroker.net/p
 Ich verwende alias'e in einem Ordner, also bei mir sind die alias'e in einem "Channel" / Ordner.
 Dieses Beispiel ist aber nur eine Möglichkeit von vielen Möglichkeiten den Selektor zu verwenden.
 
-![](https://forum.iobroker.net/assets/uploads/files/1641915591543-bildschirmfoto-2022-01-11-um-16.39.20-resized.png) 
+<img width="600" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931353539313534332d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31362e33392e32302d726573697a65642e706e67" src="https://user-images.githubusercontent.com/32881445/149938691-a8e98644-1f5b-4cce-9bc9-0c1427a34192.png">
+<img width="1327" 
 
 Hier der RAW eines solchen alias als Beispiel
 
