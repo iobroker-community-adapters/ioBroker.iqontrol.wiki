@@ -205,6 +205,7 @@ Beschreibung von @dslraser aus dem [ioBroker Forum](https://forum.iobroker.net/p
 
 ```diff
 -Badge einfügen, wenn gewünscht. (die Anzahl der geöffneten/gekippten Fenster)
+````
 
 <img width="1187" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931383534303533322d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31372e32382e31312e706e67" src="https://user-images.githubusercontent.com/32881445/149938737-f67fb4f0-4fe3-41d7-bf00-373accf47248.png">
 
