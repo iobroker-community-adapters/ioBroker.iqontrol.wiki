@@ -1,5 +1,6 @@
 Beschreibung von @dslraser aus dem [ioBroker Forum](https://forum.iobroker.net/post/739164)
 
+
 # -Fensterliste Vorarbeiten
 
 
@@ -205,7 +206,6 @@ Beschreibung von @dslraser aus dem [ioBroker Forum](https://forum.iobroker.net/p
 
 ```diff
 -Badge einfügen, wenn gewünscht. (die Anzahl der geöffneten/gekippten Fenster)
-````
 
 <img width="1187" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931383534303533322d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31372e32382e31312e706e67" src="https://user-images.githubusercontent.com/32881445/149938737-f67fb4f0-4fe3-41d7-bf00-373accf47248.png">
 
@@ -219,74 +219,83 @@ Beschreibung von @dslraser aus dem [ioBroker Forum](https://forum.iobroker.net/p
 -Bis auf die Überschrift (erkläre ich später) sieht es dann bei mir so aus.
 ```
 
-<img width="561" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931383634313135362d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31372e32382e34392e706e67" src="https://user-images.githubusercontent.com/32881445/149938741-b9d48eb6-83f8-4d9b-a41a-1411de669d46.png">
+![](https://user-images.githubusercontent.com/32881445/149987680-14f20338-43d9-4153-bccd-4ae10702d3c1.png)
 
 
+# -Ueberschriften dynamisch
 
+```diff
+-Wer dynamische Überschriften möchte:  
+-Ich verwende kleine Blockly um die Überschriften der Listen dynamisch mit Icon und Smileys zu versehen.  
+-Diese Icon oder Smileys verändern sich je nach Zustand der Geräte in den Listen.  
+-Diese Blockly erstellen in 0_userdata.0 jeweils zwei Datenpunkte.  
+-Einen für die HTML-Überschrift und einen um die Icon/Smileys an/aus schalten zu können.
+```
 
+<img width="1466" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634323234363136383536342d62696c6473636869726d666f746f2d323032322d30312d31352d756d2d31322e32382e30382e706e67" src="https://user-images.githubusercontent.com/32881445/149978258-dd914578-378b-4654-b8f7-a475698c4dde.png">
 
-# Ueberschriften dynamisch
+```diff
+-Die Überschrift habe ich hier in den Widget Einstellungen verlinkt.
+```
 
-**Wer andere Überschriften möchte**
+<img width="1311" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634323234363232343930362d62696c6473636869726d666f746f2d323032322d30312d31352d756d2d31322e32362e31352e706e67" src="https://user-images.githubusercontent.com/32881445/149978265-b1034605-5ddd-45c1-8690-f89a9feab10b.png">
 
-Ich verwende kleine Blockly um die Überschriften der Listen dynamisch mit Icon und Smileys zu versehen. Diese Icon oder Smileys verändern sich je nach Zustand der Geräte in den Listen.
-Diese Blockly erstellen in 0_userdata.0 jeweils zwei Datenpunkte. Einen für die HTML-Überschrift und einen um die Icon/Smileys an/aus schalten zu können.
-
-![](https://forum.iobroker.net/assets/uploads/files/1642246168564-bildschirmfoto-2022-01-15-um-12.28.08.png)
-
-Die Überschrift habe ich hier in den Widget Einstellungen verlinkt.
-
-![](https://forum.iobroker.net/assets/uploads/files/1642246224906-bildschirmfoto-2022-01-15-um-12.26.15.png)
-
-Beispiel:
+```diff
+-Beispiel:
+```
 
 `Temperaturen| {0_userdata.0.iQontrol.Listen.Temperaturen.Temperaturen_Ueberschrift}`
 
-Für die Icon im Blockly habe ich mir jeweils welche aus iQontrol ausgesucht. Um den Link zu finden und Dein gewünschtes Icon auszuwählen kannst Du es Dir so suchen (rechte Maustaste, Bildadresse kopieren) und in das Blockly einfügen.
+```diff
+-Für die Icon im Blockly habe ich mir jeweils welche aus iQontrol ausgesucht.  
+-Um den Link zu finden und Dein gewünschtes Icon auszuwählen kannst Du es Dir so suchen  
+-(rechte Maustaste, Bildadresse kopieren) und in das Blockly einfügen.
+```
 
-![](https://forum.iobroker.net/assets/uploads/files/1642246408878-bildschirmfoto-2022-01-15-um-12.24.14.png)
+<img width="305" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634323234363430383837382d62696c6473636869726d666f746f2d323032322d30312d31352d756d2d31322e32342e31342e706e67" src="https://user-images.githubusercontent.com/32881445/149978270-f8870d4e-f591-4da9-8bf1-4e997a73d91f.png">
 
-hier:
+```diff
+-hier im Blockly einfügen
+```
 
-![](https://forum.iobroker.net/assets/uploads/files/1642246485774-bildschirmfoto-2022-01-15-um-12.34.22.png)
+<img width="445" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634323234363438353737342d62696c6473636869726d666f746f2d323032322d30312d31352d756d2d31322e33342e32322e706e67" src="https://user-images.githubusercontent.com/32881445/149978271-d0bf4c9e-0b61-4c16-bf42-674adb11aec7.png">
 
-Die Zahlen im Blockly stehen für die Größe des Icon.
+```diff
+-Bei mir sieht das dann so aus
+```
 
-Beim ersten Start verursachen die Blockly eine Fehlermeldung, da die Datenpunkte erst angelegt werden und das Blockly schon drauf zugreifen will, aber die DP noch nicht finden kann.
-Diese Blockly nach dem einrichten also starten/stoppen und wieder starten. Beim zweiten Start sollte keine Fehlermeldung mehr kommen.
+![](https://user-images.githubusercontent.com/32881445/149987071-4f7e0405-9e7b-4cc4-bf57-6bbedbc98184.jpg)
 
-Meine aktuelle Ansicht am Handy sieht so aus:
+# -Blockly Downloads
 
-![](https://forum.iobroker.net/assets/uploads/files/1642438632054-img_0586.jpg)
+```diff
+-Blockly downloads
+```
 
-Ich verwende in diesem Beispiel Kacheln im Format 3x0,5. Beim Klick auf das vergrößern Symbol, rechts oben an der Kachel, öffnet sich die Vollbildansicht mit der gesamten Liste.
-Geräte wie Licht/Steckdosen usw. sind direkt in den Listen schaltbar. (klick auf das Symbol oder die Schrift bzw. den Zustand rechts in der Liste schaltet das Gerät an/aus)
+<details>
+<summary>Blockly Downloads: (<ins>klick to open</ins>)</summary>
 
-Hier noch die Blocklys zum Download (entpacken, die Textdatei öffnen, den gesamten Inhalt der Textdatei in die Zwischenablage kopieren und im Javasscriptadapter in ein neues leeres Blockly importieren)
+[iQontrol_Batterien_LOWBAT_Ueberschrift](https://github.com/dslraser/iQontrol_Wiki/files/7889239/iQontrol_Batterien_LOWBAT_Ueberschrift.zip)   
+[iQontrol_Batterien_Volt_Ueberschrift](https://github.com/dslraser/iQontrol_Wiki/files/7891183/iQontrol_Batterien_Volt_Ueberschrift.zip)  
+[iQontrol_Bewegungsmelder_Ueberschrift](https://github.com/dslraser/iQontrol_Wiki/files/7891185/iQontrol_Bewegungsmelder_Ueberschrift.zip)  
+[iQontrol_Fenster_Ueberschrift](https://github.com/dslraser/iQontrol_Wiki/files/7891187/iQontrol_Fenster_Ueberschrift.zip)  
+[iQontrol_Lichter_Ueberschrift](https://github.com/dslraser/iQontrol_Wiki/files/7891192/iQontrol_Lichter_Ueberschrift.zip)  
+[iQontrol_Luftfeuchtigkeit_Ueberschrift](https://github.com/dslraser/iQontrol_Wiki/files/7891194/iQontrol_Luftfeuchtigkeit_Ueberschrift.zip)  
+[iQontrol_Rollos_Ueberschrift](https://github.com/dslraser/iQontrol_Wiki/files/7891199/iQontrol_Rollos_Ueberschrift.zip)  
+[iQontrol_Steckdosen_Ueberschrift](https://github.com/dslraser/iQontrol_Wiki/files/7891200/iQontrol_Steckdosen_Ueberschrift.zip)  
+[iQontrol_Temperaturen_Ueberschrift](https://github.com/dslraser/iQontrol_Wiki/files/7891205/iQontrol_Temperaturen_Ueberschrift.zip)  
+[iQontrol_Tueren_Ueberschrift](https://github.com/dslraser/iQontrol_Wiki/files/7891208/iQontrol_Tueren_Ueberschrift.zip)  
 
-[Temperaturen_Überschrift_Blockly](https://forum.iobroker.net/assets/uploads/files/1642246911140-iqontrol_temperaturen_ueberschrift.zip)
+</details>
 
-[Luftfeuchtigkeit_Überschrift_Blockly](https://forum.iobroker.net/assets/uploads/files/1642247046141-iqontrol_luftfeuchtigkeit_ueberschrift.zip)
+```diff
+-meine Sicherung vom View und Listen für Import in iQontrol
+```
 
-[Rollos_Überschrift_Blockly](https://forum.iobroker.net/assets/uploads/files/1642247160686-iqontrol_rollos_ueberschrift.zip)
+<details>
+<summary>meine Sicherung View und Listen: (<ins>klick to open</ins>)</summary>
 
-[Lichter_Überschrift_Blockly](https://forum.iobroker.net/assets/uploads/files/1642247249656-iqontrol_lichter_ueberschrift.zip)
-
-[Steckdosen_Überschrift_Blockly](https://forum.iobroker.net/assets/uploads/files/1642247326896-iqontrol_steckdosen_ueberschrift.zip)
-
-[Bewegungsmelder_Überschrift_Blockly](https://forum.iobroker.net/assets/uploads/files/1642247402002-iqontrol_bewegungsmelder_ueberschrift.zip)
-
-[Fenster_Überschrift_Blockly](https://forum.iobroker.net/assets/uploads/files/1642321268128-iqontrol_fenster_ueberschrift.zip)
-
-[Türen_Überschrift_Blockly](https://forum.iobroker.net/assets/uploads/files/1642321283178-iqontrol_tueren_ueberschrift.zip)
-
-[Batterien_LOWBAT_Überschrift_Blockly](https://forum.iobroker.net/assets/uploads/files/1642437336080-iqontrol_batterien_lowbat_ueberschrift.zip)
-
-[Batterien_Volt_Überschrift_Blockly](https://forum.iobroker.net/assets/uploads/files/1642438538178-iqontrol_batterien_volt_ueberschrift.zip)
-
-Hier noch die Sicherung von meinem View und von den Listen. (zum Import in iQontrol)
-
-[View](https://forum.iobroker.net/assets/uploads/files/1642438728731-2022-01-17_iqontrol_0_selected_views.json.zip)
-
-[Listen](https://forum.iobroker.net/assets/uploads/files/1642438742723-2022-01-17_iqontrol_0_lists.json.zip)
+[2022-01-17_iqontrol_0_lists.json.zip](https://github.com/dslraser/iQontrol_Wiki/files/7891281/2022-01-17_iqontrol_0_lists.json.zip)  
+[2022-01-17_iqontrol_0_selected_views.json.zip](https://github.com/dslraser/iQontrol_Wiki/files/7891282/2022-01-17_iqontrol_0_selected_views.json.zip)
+</details>
 
