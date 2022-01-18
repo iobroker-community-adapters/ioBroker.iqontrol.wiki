@@ -1,9 +1,5 @@
 Beschreibung von @dslraser aus dem [ioBroker Forum](https://forum.iobroker.net/post/739164)
 
-<details>
-<summary>Wiki Bilder Listen/Zähler: (<ins>klick to open</ins>)</summary>
-</details>
-
 # -Fensterliste Vorarbeiten
 
 
@@ -223,7 +219,6 @@ Beschreibung von @dslraser aus dem [ioBroker Forum](https://forum.iobroker.net/p
 ```
 
 <img width="561" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931383634313135362d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31372e32382e34392e706e67" src="https://user-images.githubusercontent.com/32881445/149938741-b9d48eb6-83f8-4d9b-a41a-1411de669d46.png">
-
 
 
 
