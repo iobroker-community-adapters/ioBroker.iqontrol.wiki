@@ -1,16 +1,29 @@
 Beschreibung von @dslraser aus dem [ioBroker Forum](https://forum.iobroker.net/post/739164)
 
-# Beispiel Fensterliste
+<details>
+<summary>Wiki Bilder Listen/Zähler: (<ins>klick to open</ins>)</summary>
+</details>
 
-Ich verwende alias'e in einem Ordner, also bei mir sind die alias'e in einem "Channel" / Ordner.
-Dieses Beispiel ist aber nur eine Möglichkeit von vielen Möglichkeiten den Selektor zu verwenden.
+# -Fensterliste Vorarbeiten
+
+
+```diff
+-Teil 1-
+```
+
+* Ich verwende alias'e in einem Ordner, also bei mir sind die alias'e in einem "Channel" / Ordner. 
+* Dieses Beispiel ist aber nur eine Möglichkeit von vielen Möglichkeiten den Selektor zu verwenden.
 
 <img width="600" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931353539313534332d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31362e33392e32302d726573697a65642e706e67" src="https://user-images.githubusercontent.com/32881445/149938691-a8e98644-1f5b-4cce-9bc9-0c1427a34192.png">
-<img width="1327" 
 
-Hier der RAW eines solchen alias als Beispiel
+* Diese alias habe ich dann einer Aufzählung zugeordnet.
 
-`{
+<img width="1461" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931353538333831332d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31362e33392e30302e706e67" src="https://user-images.githubusercontent.com/32881445/149938686-1a5a98a9-f625-4a78-94f0-2f440c009141.png">
+
+* Hier der RAW eines solchen alias als Beispiel
+
+```
+{
   "type": "state",
   "common": {
     "name": "Bad Fenster links",
@@ -43,123 +56,178 @@ Hier der RAW eines solchen alias als Beispiel
     "owner": "system.user.admin",
     "ownerGroup": "system.group.administrator"
   }
-}`
+}
+```
 
-Diese alias habe ich dann einer Aufzählung zugeordnet.
+* Wenn es solche alias gibt, die einer Aufzählung zugeordnet sind, dann geht es im iQontrol Backend weiter.
 
-<img width="1461" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931353538333831332d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31362e33392e30302e706e67" src="https://user-images.githubusercontent.com/32881445/149938686-1a5a98a9-f625-4a78-94f0-2f440c009141.png">
+# -Fensterliste anlegen
 
-Wenn es solche alias gibt, die einer Aufzählung zugeordnet sind, dann geht es im iQontrol Backend weiter.
+```diff
+-Teil 2-
+```
 
-**über das Plus (+) eine neue Liste anlegen (Beispiel Fensterliste)**
+```diff
+-über das Plus (+) eine neue Liste anlegen (z.B. Beispiel Fensterliste)
+```
+
+```diff
+-dann rechts bei Fensterliste auf den Bleistift klicken
+```
 
 <img width="1327" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931353638393530362d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31362e34302e34302e706e67" src="https://user-images.githubusercontent.com/32881445/149938696-8fc798a1-a7c8-47e0-9f62-eb2ee170f000.png">
 
-**dann rechts auf den Bleistift klicken**
+```diff
+-es öffnet sich folgendes Bild, dort die Einstellungen vornehmen.
+```
 
-![](https://forum.iobroker.net/assets/uploads/files/1641915785613-bildschirmfoto-2022-01-11-um-16.42.44.png)
+<img width="1347" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931353738353631332d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31362e34322e34342e706e67" src="https://user-images.githubusercontent.com/32881445/149938698-c976a136-bf06-48b0-b876-d73f95b68ee0.png">
 
-**3 Counter anlegen**
+```diff
+-anschließend 3 Counter anlegen, z.B. so:
+```
 
-![](https://forum.iobroker.net/assets/uploads/files/1641915837395-bildschirmfoto-2022-01-11-um-16.43.21.png)
+<img width="1212" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931353833373339352d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31362e34332e32312e706e67" src="https://user-images.githubusercontent.com/32881445/149938701-0f99303e-8f17-4ff4-9d5a-48565233f6fc.png">
 
-**jeweils rechts auf den Bleistift klicken, Beispiel gekippt**
+```diff
+-jeweils rechts auf den Bleistift klicken, Beispiel gekippt
+```
+<img width="1221" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931353932333739392d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31362e34352e30362e706e67" src="https://user-images.githubusercontent.com/32881445/149938703-94bd37bb-aeca-4547-85a1-559cf6126f47.png">
 
-![](https://forum.iobroker.net/assets/uploads/files/1641915923799-bildschirmfoto-2022-01-11-um-16.45.06.png)
+```diff
+-Beispiel geöffnet
+```
 
-**Beispiel geöffnet**
+<img width="1234" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931353936383232352d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31362e34352e35372e706e67" src="https://user-images.githubusercontent.com/32881445/149938704-37e620a4-6b71-41ff-bc12-94ae801fdfb8.png">
 
-![](https://forum.iobroker.net/assets/uploads/files/1641915968225-bildschirmfoto-2022-01-11-um-16.45.57.png)
+```diff
+-Beispiel geschlossen
+```
 
-**Beispiel geschlossen**
+<img width="1231" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931363030363937332d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31362e34362e33332e706e67" src="https://user-images.githubusercontent.com/32881445/149938707-ebd82516-cb25-4fd7-afb8-6fb8f561b141.png">
 
-![](https://forum.iobroker.net/assets/uploads/files/1641916006973-bildschirmfoto-2022-01-11-um-16.46.33.png)
+```diff
+-anschließend zwei Calculations anlegen
+```
 
-**zwei Calculations anlegen**
+<img width="1296" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931363036353736312d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31362e34372e31362e706e67" src="https://user-images.githubusercontent.com/32881445/149938710-53b693fe-a92c-4683-96de-90790acbac99.png">
 
-![](https://forum.iobroker.net/assets/uploads/files/1641916065761-bildschirmfoto-2022-01-11-um-16.47.16.png)
+```diff
+-Fenster_sortiert auf dem Bleistift rechts anklicken.  
+-Diese Ansicht ist auch die Reihenfolge, wie die spätere sortierte Liste angezeigt wird.  
+-Also zuerst gekippt, dann geöffnet und dann geschlossen.  
+-Wer eine andere Reihenfolge will, der kann auch rechts bei den Strichen per Drag & Drop verschieben.
+```
 
-**Fenster_sortiert auf dem Bleistift rechts anklicken.Diese Ansicht ist auch die Reihenfolge, wie die spätere sortierte Liste angezeigt wird. Also zuerst gekippt, dann geöffnet und dann geschlossen. Wer eine andere Reihenfolge will, der kann auch rechts bei den Strichen per Drag & Drop verschieben.**
+<img width="600" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931363134313239312d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31362e34382e34382d726573697a65642e706e67" src="https://user-images.githubusercontent.com/32881445/149938711-e13c1132-ef21-43e1-976f-ea4a65329b77.png">
 
-![](https://forum.iobroker.net/assets/uploads/files/1641916141291-bildschirmfoto-2022-01-11-um-16.48.48-resized.png)
+```diff
+-Fenster_geoeffnet_oder_gekippt auf dem Bleistift rechts anklicken.  
+-Beide Datenpunkte addieren.
+```
 
-**Fenster_geoeffnet_oder_gekippt auf dem Bleistift rechts anklicken.**
+<img width="1289" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931363232353734322d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31362e35302e31312e706e67" src="https://user-images.githubusercontent.com/32881445/149938712-f39f568e-4f4a-40a2-a759-447b24f84e71.png">
 
-![](https://forum.iobroker.net/assets/uploads/files/1641916225742-bildschirmfoto-2022-01-11-um-16.50.11.png)
+```diff
+-Es kann sein, das man an einigen Stellen zuvor zwischen speichern muss.  
+-Damit werden die Listen angelegt und sind somit erst vorhanden sind.
+```
 
-**Es kann sein, das man an einigen Stellen zuvor zwischenspeichern muss, damit die Listen auch angelegt werden und somit vorhanden sind.**
+# -Fensterliste Widget anlegen
 
-**Jetzt folgt Teil 2 - Das Widget anlegen**
+```diff
+-Unter Geräte WIDGET AUTOMATISCH ERSTELLEN anklicken
+```
 
-**Unter Geräte WIDGET AUTOMATISCH ERSTELLEN anklicken**
+<img width="978" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931363436323736372d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31362e35332e31382e706e67" src="https://user-images.githubusercontent.com/32881445/149938715-5d4f3619-12cc-436f-9c78-f10e2112194f.png">
 
-![](https://forum.iobroker.net/assets/uploads/files/1641916462767-bildschirmfoto-2022-01-11-um-16.53.18.png)
+```diff
+-Namen vergeben und Quelle Device-Counter auswählen
+```
 
-**Namen vergeben und Quelle Device-Counter auswählen** 
+<img width="231" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931363534353537392d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31362e35352e30362e706e67" src="https://user-images.githubusercontent.com/32881445/149938717-1d7828ec-7095-4f64-b2eb-e883c9118e66.png">
 
-![](https://forum.iobroker.net/assets/uploads/files/1641916545579-bildschirmfoto-2022-01-11-um-16.55.06.png)
+```diff
+-es öffnet sich folgendes Fenster
+```
 
-**Es öffnet sich**
+<img width="1353" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931363633343234342d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31362e35362e34362e706e67" src="https://user-images.githubusercontent.com/32881445/149938718-7cc04893-ec2e-4378-9729-04ea92a54c92.png">
 
-![](https://forum.iobroker.net/assets/uploads/files/1641916634244-bildschirmfoto-2022-01-11-um-16.56.46.png)
+```diff
+-Überschrift für die Liste eintragen
+-Unter Allgemein rechts die sortiert Liste auswählen
+```
 
-**Unter Allgemein rechts die sortiert Liste auswählen**
+<img width="1299" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931363732323836302d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31362e35382e32362e706e67" src="https://user-images.githubusercontent.com/32881445/149938722-562fd6ad-5fb0-43ba-a913-4c021e2ef2eb.png">
 
-![](https://forum.iobroker.net/assets/uploads/files/1641916722860-bildschirmfoto-2022-01-11-um-16.58.26.png)
+```diff
+-Unter Datapoint Detection für diese Art alias/Liste ändern auf name
+```
 
-**Styling und Icon-Replacement mache ich zum Schluss, wenn die Liste steht.**
+`name;plainText`
 
-**Unter Datapoint Detection für diese Art alias ändern auf name**
+```diff
+-Widget erstmal erstellen/speichern und in der iQontrol View schauen was in der Liste steht.
+```
 
-`name;plainText` 
 
-damit werden die Namen der Datenpunkte angezeigt.
+```diff
+-Wenn das Widget nun wieder bearbeitet werden soll, dann über den Bleistift rechts öffnen.
+```
 
-Widget erstellen/speichern und erstmal in der iQontrol View schauen was in der Liste steht.
+<img width="1190" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931373233333831322d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31372e30362e32392e706e67" src="https://user-images.githubusercontent.com/32881445/149938724-aeb83b19-7e38-48fe-a237-23731814e6be.png">
 
-**Wenn nun das Widget wieder bearbeitet werden soll, dann über den Bleistift rechts öffnen.**
+```diff
+-Dann ist man wieder hier
+```
 
-![](https://forum.iobroker.net/assets/uploads/files/1641917154140-bildschirmfoto-2022-01-11-um-17.05.32-resized.png)
+<img width="1325" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931373238373530332d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31372e30372e35372e706e67" src="https://user-images.githubusercontent.com/32881445/149938725-b5501ba6-c07b-456e-b978-45d225ed4ed8.png">
 
-**Dann bei diesem Datenpunkt rechts auf den Bleistift klicken.**
+```diff
+-Beispiel Styling
+```
 
-![](https://forum.iobroker.net/assets/uploads/files/1641917233812-bildschirmfoto-2022-01-11-um-17.06.29.png)
+<img width="1300" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931383230353334302d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31372e32322e34372e706e67" src="https://user-images.githubusercontent.com/32881445/149938726-c1c60f8a-d17b-4abd-bd18-22bcea46cbb4.png">
 
-**Dann ist man wieder hier**
+<img width="1277" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931383236313937312d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31372e32332e34302e706e67" src="https://user-images.githubusercontent.com/32881445/149938727-a8b6565d-2b63-44f8-b0bb-2ad600fd907c.png">
 
-![](https://forum.iobroker.net/assets/uploads/files/1641917287503-bildschirmfoto-2022-01-11-um-17.07.57.png)
+<img width="1317" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931383237313236382d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31372e32332e35322e706e67" src="https://user-images.githubusercontent.com/32881445/149938729-f0bd9fab-6f4f-4d04-be71-102ffe6753bd.png">
 
-**Beispiel Styling**
+<img width="1322" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931383238323837322d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31372e32342e30312e706e67" src="https://user-images.githubusercontent.com/32881445/149938730-f25f7723-692f-4c6a-89eb-35ade94d0fca.png">
 
-![](https://forum.iobroker.net/assets/uploads/files/1641918205340-bildschirmfoto-2022-01-11-um-17.22.47.png)
+<img width="1317" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931383239323637332d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31372e32342e31312e706e67" src="https://user-images.githubusercontent.com/32881445/149938731-03828030-1dd5-4359-8df8-a15c2ec41673.png">
 
-![](https://forum.iobroker.net/assets/uploads/files/1641918261971-bildschirmfoto-2022-01-11-um-17.23.40.png)
+```diff
+-Beispiel Icon-Replacement
+```
 
-![](https://forum.iobroker.net/assets/uploads/files/1641918271268-bildschirmfoto-2022-01-11-um-17.23.52.png)
+<img width="1347" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931383339383237302d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31372e32352e35322e706e67" src="https://user-images.githubusercontent.com/32881445/149938732-a9ee1a9b-24e1-4587-bbfe-e43bc4ce603b.png">
 
-![](https://forum.iobroker.net/assets/uploads/files/1641918282872-bildschirmfoto-2022-01-11-um-17.24.01.png)
+<img width="1275" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931383430363834362d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31372e32362e30332e706e67" src="https://user-images.githubusercontent.com/32881445/149938734-2460db26-04d9-411d-985c-23d208140d5f.png">
 
-![](https://forum.iobroker.net/assets/uploads/files/1641918292673-bildschirmfoto-2022-01-11-um-17.24.11.png)
+<img width="1266" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931383431363233302d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31372e32362e31342e706e67" src="https://user-images.githubusercontent.com/32881445/149938735-3326f696-0b7d-44d9-a8c2-d4167252df7c.png">
 
-**Beispiel Icon-Replacement**
+```diff
+-Badge einfügen, wenn gewünscht. (die Anzahl der geöffneten/gekippten Fenster)
 
-![](https://forum.iobroker.net/assets/uploads/files/1641918398270-bildschirmfoto-2022-01-11-um-17.25.52.png)
+<img width="1187" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931383534303533322d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31372e32382e31312e706e67" src="https://user-images.githubusercontent.com/32881445/149938737-f67fb4f0-4fe3-41d7-bf00-373accf47248.png">
 
-![](https://forum.iobroker.net/assets/uploads/files/1641918406846-bildschirmfoto-2022-01-11-um-17.26.03.png)
+```diff
+-Rechts auf den Bleistift und den Datenpunkt mit value (Zahl) auswählen
+```
 
-![](https://forum.iobroker.net/assets/uploads/files/1641918416230-bildschirmfoto-2022-01-11-um-17.26.14.png)
+<img width="1306" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931383539303730392d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31372e32382e32342e706e67" src="https://user-images.githubusercontent.com/32881445/149938739-a2d8e3d4-c3f3-4fb1-840c-b3eb6800241c.png">
 
-**Badge einfügen (die Anzahl der geöffneten/gekippten Fenster)**
+```diff
+-Bis auf die Überschrift (erkläre ich später) sieht es dann bei mir so aus.
+```
 
-![](https://forum.iobroker.net/assets/uploads/files/1641918540532-bildschirmfoto-2022-01-11-um-17.28.11.png)
+<img width="561" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931383634313135362d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31372e32382e34392e706e67" src="https://user-images.githubusercontent.com/32881445/149938741-b9d48eb6-83f8-4d9b-a41a-1411de669d46.png">
 
-**Rechts auf den Bleistift und den Datenpunkt mit value (Zahl) auswählen**
 
-![](https://forum.iobroker.net/assets/uploads/files/1641918590709-bildschirmfoto-2022-01-11-um-17.28.24.png)
 
-**Bis auf die Überschrift (erkläre ich später) sieht es dann bei mir so aus.**
 
-![](https://forum.iobroker.net/assets/uploads/files/1641918641156-bildschirmfoto-2022-01-11-um-17.28.49.png)
+
 
 # Ueberschriften dynamisch
 
