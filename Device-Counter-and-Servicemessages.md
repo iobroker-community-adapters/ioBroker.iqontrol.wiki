@@ -1,4 +1,7 @@
 # Device-Counter
+
+# !This is deprecated, because since v2.0 the Device-Counter and Servicemessages-Functions aredirectly built in to iQontrol. Have a look at lists- and counters - default-lists!
+
 * Blockly-Script, that counts devices with defined states, for example
     * number of opened doors or windows
     * devices that are unreachable
