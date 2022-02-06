@@ -1,4 +1,7 @@
 # Create a Monitor for your ioBroker-Adapters
+
+# !This is deprecated, because Adpater-Monitor-Function is directly built in to iQontrol since v2.0. Have a look at lists- and counters - default-lists!
+
 ![image](https://user-images.githubusercontent.com/49171332/91283514-fa5b1e00-e78a-11ea-827f-02b5fbc10d14.png)
 
 ## Blockly-Script:
