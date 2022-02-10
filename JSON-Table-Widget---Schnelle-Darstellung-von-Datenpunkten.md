@@ -2,7 +2,7 @@
 
 1. Auf einer beliebigen Ansich "Widget automatisch erstellen" anklicken: ![be8f30d5-c389-44f6-87f4-354d152b1f34-image.png](https://forum.iobroker.net/assets/uploads/files/1644513112813-be8f30d5-c389-44f6-87f4-354d152b1f34-image.png) 
 2. Als Widget-Quelle "JSON-Table-Widget" wählen: ![acf441d4-1f92-425d-8a61-8274dbe36379-image.png](https://forum.iobroker.net/assets/uploads/files/1644513329643-acf441d4-1f92-425d-8a61-8274dbe36379-image.png) 
-3. Im Konfigurations-Dialog des Widgets unter "Datapoint Detection" bei "Add standard translations" "German" auswählen und mit "OK" speichern: ![44d1fed3-9574-478a-94b4-1a55926cabfe-image.png](https://forum.iobroker.net/assets/uploads/files/1644514204220-44d1fed3-9574-478a-94b4-1a55926cabfe-image.png) 
+3. Im Konfigurations-Dialog des Widgets unter "Datapoint Detection" bei "Add standard translations" "German" auswählen (bei der neuen Version ist bereits die System-Sprache ausgewählt) und mit "OK" speichern: ![44d1fed3-9574-478a-94b4-1a55926cabfe-image.png](https://forum.iobroker.net/assets/uploads/files/1644514204220-44d1fed3-9574-478a-94b4-1a55926cabfe-image.png) 
 4. Optional kann man dem Widget einen Namen geben, z.B. "Lichter Wohnzimmer"
 5. Das Widget mit "Widget automatisch erstellen" abspeichern: ![51133e58-6c04-4f35-a658-8ad4395aab7a-image.png](https://forum.iobroker.net/assets/uploads/files/1644513238277-51133e58-6c04-4f35-a658-8ad4395aab7a-image.png) 
 6. Beim neu erstellten Gerät nun auf den Stift zum Editieren klicken: ![56f3a6f7-e87d-45c7-8fae-fbb047005c92-image.png](https://forum.iobroker.net/assets/uploads/files/1644513384441-56f3a6f7-e87d-45c7-8fae-fbb047005c92-image.png) 
