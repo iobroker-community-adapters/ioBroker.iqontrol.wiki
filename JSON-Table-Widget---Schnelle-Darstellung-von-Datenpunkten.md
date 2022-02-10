@@ -1,0 +1,13 @@
+### Schnelle Visualisierung von mehreren Datenpunkten
+
+1. Auf einer beliebigen Ansich "Widget automatisch erstellen" anklicken: ![be8f30d5-c389-44f6-87f4-354d152b1f34-image.png](https://forum.iobroker.net/assets/uploads/files/1644513112813-be8f30d5-c389-44f6-87f4-354d152b1f34-image.png) 
+2. Als Widget-Quelle "JSON-Table-Widget" wählen: ![acf441d4-1f92-425d-8a61-8274dbe36379-image.png](https://forum.iobroker.net/assets/uploads/files/1644513329643-acf441d4-1f92-425d-8a61-8274dbe36379-image.png) 
+3. Im Konfigurations-Dialog des Widgets unter "Datapoint Detection" bei "Add standard translations" "German" auswählen und mit "OK" speichern: ![44d1fed3-9574-478a-94b4-1a55926cabfe-image.png](https://forum.iobroker.net/assets/uploads/files/1644514204220-44d1fed3-9574-478a-94b4-1a55926cabfe-image.png) 
+4. Optional kann man dem Widget einen Namen geben, z.B. "Lichter Wohnzimmer"
+5. Das Widget mit "Widget automatisch erstellen" abspeichern: ![51133e58-6c04-4f35-a658-8ad4395aab7a-image.png](https://forum.iobroker.net/assets/uploads/files/1644513238277-51133e58-6c04-4f35-a658-8ad4395aab7a-image.png) 
+6. Beim neu erstellten Gerät nun auf den Stift zum Editieren klicken: ![56f3a6f7-e87d-45c7-8fae-fbb047005c92-image.png](https://forum.iobroker.net/assets/uploads/files/1644513384441-56f3a6f7-e87d-45c7-8fae-fbb047005c92-image.png) 
+7. Bei STATE als Typ "Konstante" auswählen: ![bc602725-d051-40ac-a181-46310318f8da-image.png](https://forum.iobroker.net/assets/uploads/files/1644513429015-bc602725-d051-40ac-a181-46310318f8da-image.png) 
+8. Nun kann man bei STATE die Liste der gewünschen Datenpunkte in folgendem Format eingeben: ``["alias.0.Licht Wohnzimmer Spot.SET", "alias.0.Licht Wohnzimmer Deckenleuchte.SET"]`` (Natürlich mit den eigenen Datenpunkten)
+9. Alles speichern. Das führt dann schon mal zu folgendem Ergebnis: ![b4b8fb5c-14e4-40ec-9019-ab86676fe852-image.png](https://forum.iobroker.net/assets/uploads/files/1644514424702-b4b8fb5c-14e4-40ec-9019-ab86676fe852-image.png) 
+10. Finetuning: Um Einstellungen am Widget zu verändern, gehst man bei BACKGROUND_URL auf den Stift. Dann öffnen sich wieder die Widget-Einstellungen. Hier muss man sich einfach mal durchklicken. Man kann z.B. eine Überschrift vergeben, Farben ändern, Icons einfügen, festlegen wie sich die Tabelle bei verschiedenen Auflösungen verändert, Sortierungen etc.
+11. Mit den Icon-Replacements kann man auch bestimmte Werte mit Icons darstellen lassen
