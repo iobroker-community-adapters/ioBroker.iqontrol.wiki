@@ -22,7 +22,7 @@ Optionally you can provide up to 10 favorite-positions, that will be displayed o
 ## Custom Favorites-Icons:
 You can provide a custom icon for every favorites-position. 
 1. You can use marker_blue.png, marker_cyan.png, marker_green.png, marker_orange.png, marker_pink.png, marker_purple.png, marker_red.png and marker_yellow.png directly.
-2. You can also use an absolute url that points to a icon file
+2. You can also use an absolute url that points to an icon file
 3. To access the userimages, that you have uploaded into iQontrol, you have to prepend the following prefix:
 ``./../../../../iqontrol.meta/userimages/``
 
