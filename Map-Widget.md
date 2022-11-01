@@ -1,16 +1,16 @@
 # Map-Widget
 
 ## Add new Widget:
-### 1:
+### 1 - Autocreate widget:
 ![image](https://user-images.githubusercontent.com/49171332/199314565-627b0bdb-417a-4ddb-82f7-f6b2a6c4eb9f.png)
 
-### 2:
+### 2 - Open dropdown:
 ![image](https://user-images.githubusercontent.com/49171332/199314820-af29cb87-d8c9-4922-92e6-25fdad049f21.png)
 
-### 3:
+### 3 - Chose Map:
 ![image](https://user-images.githubusercontent.com/49171332/199315071-1b2ea1aa-9304-4554-af8d-cc6cb074a621.png)
 
-### 4:
+### 4 - Settings:
 You can chose an instance number, if you want to have several different maps in your iQontrol configuration. You can also chose a name:
 ![image](https://user-images.githubusercontent.com/49171332/199315567-17f5535a-d684-4be7-b7fd-a76a6d5a66ce.png)
 
