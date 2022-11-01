@@ -4,7 +4,7 @@
 ### 1 - Autocreate widget:
 ![image](https://user-images.githubusercontent.com/49171332/199314565-627b0bdb-417a-4ddb-82f7-f6b2a6c4eb9f.png)
 
-### 2 - Open dropdown:
+### 2 - Open Dropdown:
 ![image](https://user-images.githubusercontent.com/49171332/199314820-af29cb87-d8c9-4922-92e6-25fdad049f21.png)
 
 ### 3 - Chose Map:
@@ -14,7 +14,7 @@
 You can chose an instance number, if you want to have several different maps in your iQontrol configuration. You can also chose a name:
 ![image](https://user-images.githubusercontent.com/49171332/199315567-17f5535a-d684-4be7-b7fd-a76a6d5a66ce.png)
 
-## Set Position data in the ioBroker object tree:
+## Set Position Data in the ioBroker Object Tree:
 Provide latitude, longitude and zoom.
 Optionally you can provide up to 10 favorite-positions, that will be displayed on your map.
 ![image](https://user-images.githubusercontent.com/49171332/199316260-aaf2502c-06a7-451a-adcc-b2a9f60a6986.png)
