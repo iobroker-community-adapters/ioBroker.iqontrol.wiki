@@ -24,7 +24,7 @@ You can provide a custom icon for every favorites-position.
 1. You can use marker_blue.png, marker_cyan.png, marker_green.png, marker_orange.png, marker_pink.png, marker_purple.png, marker_red.png and marker_yellow.png directly.
 2. You can also use an absolute url that points to an icon file
 3. To access the userimages, that you have uploaded into iQontrol, you have to prepend the following prefix:
-``./../../../../iqontrol.meta/userimages/``
+``./../../../../iqontrol.meta/userimages/`` (see example above)
 
 # Result:
 ![image](https://user-images.githubusercontent.com/49171332/199317547-0f02d790-6729-46f5-9292-73434abc11b3.png)
