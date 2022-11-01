@@ -15,7 +15,7 @@ You can chose an instance number, if you want to have several different maps in 
 ![image](https://user-images.githubusercontent.com/49171332/199315567-17f5535a-d684-4be7-b7fd-a76a6d5a66ce.png)
 
 ## Set Position data in the ioBroker object tree:
-Provice latitude, longitude and zoom.
+Provide latitude, longitude and zoom.
 Optionally you can provide up to 10 favorite-positions, that will be displayed on your map.
 ![image](https://user-images.githubusercontent.com/49171332/199316260-aaf2502c-06a7-451a-adcc-b2a9f60a6986.png)
 
